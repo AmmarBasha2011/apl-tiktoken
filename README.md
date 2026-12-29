@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة tiktoken للغة APL
 
 عد الرموز لنماذج OpenAI. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tiktoken`.
